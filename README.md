@@ -33,15 +33,6 @@ Tools & Dependencies:
 
 NPM
 
-Git & GitHub
-🔧 Installation & Setup
-1️⃣ Clone the repository
-git clone https://github.com/git-shubham94/fed_hackathon
-cd fed_hackathon
-
-2️⃣ Install dependencies
-npm install
-
 3️⃣ Run the development server
 npm run dev
 
